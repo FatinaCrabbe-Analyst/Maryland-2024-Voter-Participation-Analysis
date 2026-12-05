@@ -52,6 +52,7 @@ Tableau was used to communicate the findings through interactive visualizations.
 Explore the interactive Tableau dashboard:
 
 [View the Maryland 2024 Voter Participation Dashboard](https://public.tableau.com/app/profile/fatina.crabbe/viz/Maryland2024VoterParticipationAnalysis/Maryland2024VoterParticipationDashboard)
+![Maryland 2024 Voter Participation Dashboard](Dashboard/dashboard_screenshot.png)
 
 ## Project Files
 
